@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="selenium kt" parallel="methods" thread-count="2">
+    <test name="selenium1">
+        <groups>
+            <run>
+                <include name="login"/>
+                <include name="regression"/>
+                <include name="regression password incorrect"/>
+                <include name="login click on home"/>
+
+            </run>
+        </groups>
+        <classes>
+            <class name="Homepage"/>
+        </classes>
+    </test>
+</suite>

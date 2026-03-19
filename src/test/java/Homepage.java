@@ -60,7 +60,7 @@ public class Homepage {
         //submitusernameandpwd( "student1","Password123");
         HomePageMethods HPG=new HomePageMethods(driver);
         HPG.submitusernameandpwd("username","password");
-        Thread.sleep(3000);
+        Thread.sleep(30000);
         String actualErrorMsg = driver.findElement(By.id("error")).getText();
         String expectedErrorMsg = "Your username is invalid!";
         Assert.assertEquals(actualErrorMsg, expectedErrorMsg);
